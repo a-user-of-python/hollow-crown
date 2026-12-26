@@ -58,7 +58,7 @@ built from the **SRD 5.2.1** (CC-BY 4.0, Wizards of the Coast LLC).
 
 ## Licensing
 
-The story, characters, places, maps and code of The Hollow Crown are © the author —
+The story, characters, places, maps and code of The Hollow Crown are licensed under the Apache License 2.0 (see LICENSE) —
 all rights reserved; viewing only, no use or redistribution without written permission.
 
 Dungeons & Dragons rules content is drawn from the System Reference Document 5.2.1,
